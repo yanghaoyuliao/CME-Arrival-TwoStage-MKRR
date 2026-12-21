@@ -1,0 +1,205 @@
+{
+  "scenarios": {
+    "historical": {
+      "cv_mae": 12.47124268352757,
+      "cv_sd": 1.4371038677992127,
+      "pooled_mae": 12.468078316724807,
+      "n": 298,
+      "rmse": 16.017019064011006,
+      "bias": -2.1066041963479125,
+      "count12": 167,
+      "count24": 261
+    },
+    "historical_rep4": {
+      "cv_mae": 11.524427753360792,
+      "cv_sd": 1.0853793859149314,
+      "pooled_mae": 11.52129904386448,
+      "n": 298,
+      "rmse": 14.940771001782222,
+      "bias": -1.9270370065232516,
+      "count12": 179,
+      "count24": 267
+    },
+    "results": {
+      "cv_mae": 12.650708612323715,
+      "cv_sd": 1.3628954388564933,
+      "pooled_mae": 12.644200967758657,
+      "n": 298,
+      "rmse": 16.3788692309379,
+      "bias": -1.0123732347641627,
+      "count12": 172,
+      "count24": 255
+    },
+    "results_matched_images_only": {
+      "cv_mae": 13.114238530492187,
+      "cv_sd": 1.7048901386630615,
+      "pooled_mae": 13.109019346900658,
+      "n": 298,
+      "rmse": 16.84107226702898,
+      "bias": -1.4157298262506504,
+      "count12": 162,
+      "count24": 248
+    },
+    "results_images_only": {
+      "cv_mae": 12.64296542461126,
+      "cv_sd": 1.2283545243717184,
+      "pooled_mae": 12.636102810690696,
+      "n": 298,
+      "rmse": 16.154254621137365,
+      "bias": -0.8284380399104876,
+      "count12": 170,
+      "count24": 257
+    },
+    "results_transfer": {
+      "cv_mae": 11.888049993114262,
+      "cv_sd": 1.021544162677469,
+      "pooled_mae": 11.879640913847766,
+      "n": 298,
+      "rmse": 15.66447135281401,
+      "bias": -1.04530319132581,
+      "count12": 182,
+      "count24": 266
+    },
+    "results_paired_transfer": {
+      "cv_mae": 12.288791497256748,
+      "cv_sd": 1.0991536816697343,
+      "pooled_mae": 12.279482862326187,
+      "n": 298,
+      "rmse": 15.984469597806704,
+      "bias": -0.9492862981657845,
+      "count12": 169,
+      "count24": 261
+    },
+    "results_matched_catalog_aux": {
+      "cv_mae": 11.869030762614878,
+      "cv_sd": 1.229828259093502,
+      "pooled_mae": 11.862885834571554,
+      "n": 298,
+      "rmse": 15.780379470405949,
+      "bias": -1.547049506840813,
+      "count12": 184,
+      "count24": 260
+    },
+    "results_catalog_aux": {
+      "cv_mae": 11.770885286085743,
+      "cv_sd": 1.135623099303005,
+      "pooled_mae": 11.762422109448272,
+      "n": 298,
+      "rmse": 15.502181706148386,
+      "bias": -1.3424957489245566,
+      "count12": 185,
+      "count24": 263
+    }
+  },
+  "paired_ci_pooled": [
+    -1.5682794721429503,
+    0.39488315598630475
+  ],
+  "paired_mean": -0.5884374028770423,
+  "ten_fold_label_mask": {
+    "folds": [
+      {
+        "fold": 0,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 1,
+        "events": 30,
+        "max_delta_hours": 1.4210854715202004e-14,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 2,
+        "events": 30,
+        "max_delta_hours": 1.4210854715202004e-14,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 3,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 4,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 5,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 6,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 7,
+        "events": 30,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 8,
+        "events": 29,
+        "max_delta_hours": 1.4210854715202004e-14,
+        "max_physics_delta": 0.0
+      },
+      {
+        "fold": 9,
+        "events": 29,
+        "max_delta_hours": 0.0,
+        "max_physics_delta": 0.0
+      }
+    ],
+    "events": 298,
+    "max_delta_hours": 1.4210854715202004e-14
+  },
+  "temporal_test": {
+    "train": 231,
+    "test": 67,
+    "external_train": 976,
+    "train_through": 2019,
+    "test_years": "2020-2024",
+    "mae": 12.85181437028099,
+    "bias": 2.1773940730276546,
+    "rmse": 17.36206296102292,
+    "within12": 40,
+    "within24": 55
+  },
+  "event_count": 298,
+  "versions": {
+    "python": "3.8.18 (default, Sep 11 2023, 13:40:15) \n[GCC 11.2.0]",
+    "numpy": "1.19.5",
+    "sklearn": "1.3.2",
+    "scipy": "1.10.1"
+  },
+  "sha256": {
+    "/wangc/lyhy/code/my_essay/exp11_29/paired_transfer.py": "78f481147e6e4060ace092b2687351c79d45675c720ee3e15b60f4efd683bee4",
+    "/wangc/lyhy/code/my_essay/exp11_29/report.py": "c52f11941082f3db7656e2e1ab674f074fe2cf92179b67785f47a71f56be577f",
+    "/wangc/lyhy/code/my_essay/exp11_29/train.py": "a76931c6db0ac194560615ae682c7a9acd6083f46c94dabd75bd20174ee8dda4",
+    "/wangc/lyhy/code/my_essay/exp11_29/make_features.py": "0c4d6cc6ee3f929b8a0aab7b91af32346a4378c4031f41d2d664e32af8955bfb",
+    "/wangc/lyhy/code/my_essay/exp11_29/verify.py": "f55671a82876792d4b2eae52d6d24c7e29c9f3999754af235f41bd0f1151a452",
+    "/wangc/lyhy/code/my_essay/exp11_29/fusion.py": "25cc6ddc1f88e71aa480f5bb9d80a05fe2a5b0a36aadead52d6c155d2d6aae3f",
+    "/wangc/lyhy/code/my_essay/exp11_29/transfer.py": "c5108dbbecfd52ddf08d209ab13514a440e932d2c0a36b37c5eb6f3c36460637",
+    "/wangc/lyhy/code/my_essay/exp11_29/disk_features.py": "cc816fbd4efbb22c8920a80bab853fddc997c30789a6df0eccd17b354d0e9d19",
+    "/wangc/lyhy/code/my_essay/exp11_29/matched.py": "2a5feead2a51074bf86167b7ea7d61cf88777e5548cc30a9d04988049015ad32",
+    "/wangc/lyhy/code/my_essay/exp11_29/external_physics.py": "ccb9bc7361cf1d54bb9bf5091a42b1d33f65ba2c8506e4bfb89a095581d86e74",
+    "/wangc/lyhy/code/my_essay/exp11_29/chronological.py": "65e7755e3ea9533b1b2bf8abf62a86a00e4b1579a6560787187d9d8fb0adc564",
+    "/wangc/lyhy/code/my_essay/exp10_28/manifests/splits.json": "27ae432283a8d2bb0016ea5f594d906486a4a444b96556777654fc3afd09a870",
+    "/wangc/lyhy/code/my_essay/exp10_28/manifests/events.json": "75366ea9b2f501f809dc898aaf82e31d2709b38258f7f520f1153d3718632d1d",
+    "/wangc/lyhy/code/my_essay/exp10_28/cache/physics4.npy": "8aae221b6a505e90843fa69241fcd0e670cd3a468febd2271fa47c0047febce6",
+    "/wangc/lyhy/code/my_essay/exp10_28/cache/physics23.npy": "4bd23d1d8a83727b7fc673b03caf5d34ac7a05388860fb5e9d48ea36f17b1dd7",
+    "/wangc/lyhy/code/my_essay/exp10_28/cache/targets.npy": "390a04314aacb1b2e048bba0ae235ead1c18e7a48f29b2c21d0a71a0513e17d2",
+    "/wangc/lyhy/code/my_essay/exp11_29/external_training.npz": "ec1cb92508080d968bf184cf72a8185e66feeb6ba888eac2ac21ca63c6115d9a",
+    "/wangc/lyhy/code/my_essay/exp11_29/external_physics.joblib": "d26f5e8b2f100337f0be46c30d744fe45dee2690af979b61c034481b03936aa6",
+    "/wangc/lyhy/code/my_essay/exp11_29/results_transfer/predictions.csv": "9ffc9017b4aad4fd7bc0b94a6a9754b85347589bfb2a6b18a518f5502adea69e"
+  }
+}

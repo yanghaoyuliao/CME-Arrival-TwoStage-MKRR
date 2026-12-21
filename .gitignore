@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+*.fits
+*.fts
+*.pdf
+*.png
+*.svg
+*.tiff
+.DS_Store

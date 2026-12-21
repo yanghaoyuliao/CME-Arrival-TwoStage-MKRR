@@ -1,0 +1,7 @@
+Event_ID,Case_Category,Onset_UT,Last_C2_Cutoff_UT,Observed_Arrival_UT,Catalog_v_kms,Recognized_v_hat_kms,Catalog_w_deg,Recognized_w_hat_deg,Catalog_a_ms2,Recognized_a_hat_ms2,Catalog_log10M_dex,Recognized_log10M_hat_dex,Observed_T_h,Predicted_T_hat_h,Residual_e_h
+2003-10-28T11_30_00,Halloween Extreme Halo Superstorm,2003-10-28 11:30:00,2003-10-28 21:08:00,2003-10-29 06:11:00,2459,2071,360,360,-105.2,-83.2,16.83,16.31,9.05,14.47,+5.42
+2012-03-07T00_24_00,Solar Cycle 24 Ultra-Fast Halo Storm,2012-03-07 00:24:00,2012-03-07 10:24:00,2012-03-08 11:03:00,2684,1863,360,360,-88.2,-13.9,16.15,16.30,24.65,29.24,+4.59
+2017-09-04T20_36_00,September 2017 Fast Halo Event,2017-09-04 20:36:00,2017-09-05 06:36:00,2017-09-06 23:47:00,1418,1135,360,325,47.5,-29.1,15.88,15.79,41.18,41.20,+0.02
+2024-05-10T07_12_00,May 2024 Gannon Superstorm Halo,2024-05-10 07:12:00,2024-05-10 17:12:00,2024-05-12 09:17:00,953,933,360,309,-12.3,-16.4,16.08,16.13,40.08,46.92,+6.84
+2015-05-02T09_48_00,Narrow Flank-Encounter Projection Case,2015-05-02 09:48:00,2015-05-02 19:48:00,2015-05-07 21:00:00,415,499,9,221,-31.9,9.1,NA,15.25,121.20,70.97,-50.23
+2011-10-27T12_00_00,Slow Halo Interplanetary Deceleration Case,2011-10-27 12:00:00,2011-10-27 21:48:00,2011-11-01 09:07:00,570,558,360,275,-5.0,3.3,15.76,15.64,107.32,57.10,-50.21
